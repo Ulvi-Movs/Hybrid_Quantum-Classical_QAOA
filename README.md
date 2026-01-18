@@ -1,6 +1,6 @@
 # Hybrid Quantum-Classical QAOA for Counterfactual Explanations
 
-A quantum computing framework for generating counterfactual explanations on tabular data using **Binary Hybrid QAOA** (Quantum Approximate Optimization Algorithm).
+A quantum computing framework for generating counterfactual explanations on tabular data using **Hybrid QAOA** (Quantum Approximate Optimization Algorithm).
 
 ## 🎯 Overview
 
@@ -8,7 +8,7 @@ This project implements a hybrid quantum-classical approach to generate counterf
 
 ### Key Features
 
-- **Binary Hybrid QAOA**: State-of-the-art quantum-classical hybrid architecture
+- **Hybrid QAOA**: State-of-the-art quantum-classical hybrid architecture
 - **Multiple Dataset Support**: 6 benchmark datasets (Moons, Iris, Diabetes, Wine, Breast Cancer, Adult)
 - **Unified Interface**: Single command to run experiments on all datasets
 - **Hardware Toggle**: Switch between local simulation and real IBM Quantum hardware
