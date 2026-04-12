@@ -1,6 +1,6 @@
-# Hybrid Quantum-Classical QAOA for Counterfactual Explanations
+# QIOCE: QAOA-inspired Optimization for Counterfactual Explanation
 
-A quantum computing framework for generating counterfactual explanations on tabular data using **Hybrid QAOA** (Quantum Approximate Optimization Algorithm).
+A quantum computing framework for generating counterfactual explanations on tabular data using **QAOA-inspired optimization** (Quantum Approximate Optimization Algorithm).
 
 ## 🎯 Overview
 
@@ -8,7 +8,7 @@ This project implements a hybrid quantum-classical approach to generate counterf
 
 ### Key Features
 
-- **Hybrid QAOA**: State-of-the-art quantum-classical hybrid architecture
+- **QIOCE Framework**: QAOA-inspired optimization for counterfactual explanation
 - **Multiple Dataset Support**: 6 benchmark datasets (Moons, Iris, Diabetes, Wine, Breast Cancer, Adult)
 - **Unified Interface**: Single command to run experiments on all datasets
 - **Hardware Toggle**: Switch between local simulation and real IBM Quantum hardware
@@ -22,7 +22,7 @@ This project implements a hybrid quantum-classical approach to generate counterf
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/Hybrid_Quantum-Classical_QAOA.git
+git clone git@github.com:Ulvi-Movs/Hybrid_Quantum-Classical_QAOA.git
 cd Hybrid_Quantum-Classical_QAOA
 
 # Install dependencies
@@ -69,7 +69,7 @@ X_test = scaler.transform(X_test)
 classifier = RandomForestClassifier(n_estimators=100, random_state=42)
 classifier.fit(X_train, y_train)
 
-# Initialize Binary Hybrid QAOA model
+# Initialize QIOCE model
 model = BinaryHybridQAOACounterfactualModel(
     n_continuous_features=2,
     categorical_features_dims=[],
@@ -113,9 +113,9 @@ print(f"Counterfactual: {x_counterfactual}")
 Hybrid_Quantum-Classical_QAOA/
 ├── qioi/                          # Core package
 │   ├── __init__.py
-│   ├── binary_hybrid_model.py     # Binary Hybrid QAOA implementation ⭐
-│   ├── hybrid_model.py            # Hybrid quantum-classical model
-│   ├── hybrid_quantum_circuit.py  # Hybrid quantum circuit
+│   ├── binary_hybrid_model.py     # Binary QIOCE implementation ⭐
+│   ├── hybrid_model.py            # QIOCE quantum-classical model
+│   ├── hybrid_quantum_circuit.py  # QIOCE quantum circuit
 │   ├── quantum_hardware.py        # IBM Quantum hardware interface
 │   ├── data.py                    # Data utilities
 │   ├── evaluation.py              # Evaluation metrics
@@ -206,12 +206,12 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 If you use this framework in your research, please cite:
 
 ```bibtex
-@software{hybrid_qaoa_2025,
-  title = {Hybrid Quantum-Classical QAOA for Counterfactual Explanations},
-  author = {Your Name},
-  year = {2025},
+@software{qioce_2026,
+  title = {QIOCE: QAOA-inspired Optimization for Counterfactual Explanation},
+  author = {Ulvi Movsum-zada},
+  year = {2026},
   version = {1.0.0},
-  url = {https://github.com/yourusername/Hybrid_Quantum-Classical_QAOA}
+  url = {https://github.com/Ulvi-Movs/Hybrid_Quantum-Classical_QAOA}
 }
 ```
 
@@ -224,8 +224,8 @@ If you use this framework in your research, please cite:
 
 ## 📧 Contact
 
-For questions or issues, please open an issue on GitHub or contact [your.email@example.com](mailto:your.email@example.com).
+For questions or issues, please open an issue on GitHub or contact [ulvi.movsumzade@gmail.com](mailto:ulvi.movsumzade@gmail.com).
 
 ---
 
-**Version**: 1.0.0 | **License**: MIT | **Focus**: Binary Hybrid QAOA
+**Version**: 1.0.0 | **License**: MIT | **Focus**: QIOCE

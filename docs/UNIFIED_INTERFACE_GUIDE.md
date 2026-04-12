@@ -440,5 +440,3 @@ For issues or questions:
 - Open an issue on GitHub
 
 ---
-
-**Made with Bob** 🤖

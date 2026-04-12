@@ -37,5 +37,3 @@ __all__ = [
     'visualize_multiple_counterfactuals',
     'visualize_multiple_counterfactuals_per_factual'
 ]
-
-# Made with Bob

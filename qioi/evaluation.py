@@ -113,5 +113,3 @@ def plot_counterfactuals(X_factual, X_counterfactual, y_factual, classifier, fea
     plt.tight_layout()
     
     return plt.gcf()
-
-# Made with Bob

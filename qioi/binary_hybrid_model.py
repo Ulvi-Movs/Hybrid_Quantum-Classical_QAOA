@@ -1120,5 +1120,3 @@ class BinaryHybridQAOACounterfactualModel(HybridQAOACounterfactualModel):
         print(f"\n💾 Results saved to: {filename}")
         
         return filename
-
-# Made with Bob

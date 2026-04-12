@@ -75,5 +75,3 @@ def encode_features_for_qioi(X, n_qubits=None):
     X_normalized = 2 * np.pi * (X - X_min) / (X_max - X_min) - np.pi
     
     return X_normalized
-
-# Made with Bob

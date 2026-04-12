@@ -1,8 +1,8 @@
-# Hybrid QAOA Technical Reference
+# QIOCE Technical Reference
 
-## Complete Technical Documentation of the Hybrid QAOA Counterfactual Generation Mechanism
+## Complete Technical Documentation of QIOCE: QAOA-inspired Optimization for Counterfactual Explanation
 
-**Last Updated:** 2025-01-11  
+**Last Updated:** 2026-04-11  
 **Version:** 2.0  
 **Implementation Files:** `qioi/hybrid_model.py`, `qioi/binary_hybrid_model.py`
 
@@ -1119,5 +1119,5 @@ model = HybridQAOACounterfactualModel(
 ---
 
 **Document Version:** 2.0  
-**Last Updated:** 2025-01-11  
-**Maintained By:** QIOI Development Team
+**Last Updated:** 2026-04-11  
+**Maintained By:** QIOCE Development Team

@@ -1,6 +1,6 @@
 # Repository Structure
 
-This document describes the clean structure of the Hybrid Quantum-Classical QAOA repository for publication.
+This document describes the clean structure of the QIOCE (QAOA-inspired Optimization for Counterfactual Explanation) repository for publication.
 
 ## 📁 Directory Structure
 
@@ -8,8 +8,8 @@ This document describes the clean structure of the Hybrid Quantum-Classical QAOA
 Hybrid_Quantum-Classical_QAOA/
 ├── qioi/                          # Core Python package
 │   ├── __init__.py                # Package initialization
-│   ├── binary_hybrid_model.py     # Binary Hybrid QAOA implementation (main)
-│   ├── hybrid_model.py            # Hybrid quantum-classical model
+│   ├── binary_hybrid_model.py     # Binary QIOCE implementation (main)
+│   ├── hybrid_model.py            # QIOCE quantum-classical model
 │   ├── hybrid_quantum_circuit.py  # Quantum circuit construction
 │   ├── quantum_hardware.py        # IBM Quantum hardware interface
 │   ├── data.py                    # Data loading and preprocessing utilities

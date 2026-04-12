@@ -1,8 +1,8 @@
-# Hybrid Quantum-Classical QAOA for Counterfactual Explanation Generation: A Detailed Methodology
+# QIOCE: QAOA-inspired Optimization for Counterfactual Explanation - A Detailed Methodology
 
 ## Abstract
 
-We present a hybrid quantum-classical approach for generating counterfactual explanations using the Quantum Approximate Optimization Algorithm (QAOA). Our method encodes both continuous and categorical features in quantum states, employs specialized mixer Hamiltonians to preserve categorical constraints, and combines quantum optimization with classical refinement to produce high-quality counterfactual explanations. Comprehensive experiments across four diverse datasets (Moons, Wine, Iris, Diabetes) demonstrate significant and consistent quantum advantage: quantum initialization achieves 100% validity after refinement compared to 48.8% for random initialization—a 2.25× average improvement. Individual dataset improvements range from 1.67× to 3.60×, with all results statistically significant (p < 0.01). The approach has been validated on both quantum simulators and real IBM Quantum hardware (ibm_fez, 5 qubits), demonstrating practical viability across synthetic, chemical, biological, and medical domains.
+We present QIOCE (QAOA-inspired Optimization for Counterfactual Explanation), a quantum-inspired approach for generating counterfactual explanations using principles from the Quantum Approximate Optimization Algorithm (QAOA). Our method encodes both continuous and categorical features in quantum states, employs specialized mixer Hamiltonians to preserve categorical constraints, and combines quantum optimization with classical refinement to produce high-quality counterfactual explanations. Comprehensive experiments across four diverse datasets (Moons, Wine, Iris, Diabetes) demonstrate significant and consistent quantum advantage: quantum initialization achieves 100% validity after refinement compared to 48.8% for random initialization—a 2.25× average improvement. Individual dataset improvements range from 1.67× to 3.60×, with all results statistically significant (p < 0.01). The approach has been validated on both quantum simulators and real IBM Quantum hardware (ibm_fez, 5 qubits), demonstrating practical viability across synthetic, chemical, biological, and medical domains.
 
 ---
 
@@ -1058,7 +1058,7 @@ The approach is modular, scalable, and suitable for both research and practical 
 
 **Document Type**: Publication-Ready Methodology
 **Version**: 4.0
-**Date**: November 11, 2025
+**Date**: April 11, 2026
 **Verified Against**: Implementation in `qioi/hybrid_model.py` (924 lines) and `qioi/binary_hybrid_model.py` (1108 lines)
 
 **Experimental Validation**:

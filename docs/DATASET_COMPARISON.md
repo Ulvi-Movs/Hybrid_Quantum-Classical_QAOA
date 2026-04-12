@@ -468,5 +468,5 @@ The Binary Hybrid QAOA model works across a wide range of datasets, from simple 
 
 ---
 
-*Last updated: 2025-11-09*
+*Last updated: 2026-04-11*
 *Part of the Binary Hybrid QAOA Counterfactual Generation project*

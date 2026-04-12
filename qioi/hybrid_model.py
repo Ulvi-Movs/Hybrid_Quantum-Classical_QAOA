@@ -1732,5 +1732,3 @@ class HybridQAOACounterfactualModel:
         self.beta_params = original_beta
         
         return counterfactuals_continuous, counterfactuals_categorical
-
-# Made with Bob

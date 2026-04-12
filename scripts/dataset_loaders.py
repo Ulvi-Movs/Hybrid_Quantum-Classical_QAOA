@@ -1372,6 +1372,3 @@ def load_lending_club_dataset(random_state=42):
         print(f"Error loading Lending Club dataset: {e}")
         print("Please ensure Kaggle API is set up with credentials in ~/.kaggle/kaggle.json")
         raise
-
-
-# Made with Bob

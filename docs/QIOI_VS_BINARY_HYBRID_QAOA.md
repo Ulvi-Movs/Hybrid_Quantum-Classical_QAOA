@@ -472,4 +472,4 @@ class BinaryHybridQAOACounterfactualModel:
 ---
 
 *Document created as part of codebase refactoring to remove QIOI and standardize on Binary Hybrid QAOA.*
-*Last updated: 2025-11-09*
+*Last updated: 2026-04-11*

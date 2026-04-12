@@ -680,5 +680,3 @@ class QuantumHardwareBackend:
             decimal_value = int(most_frequent, 2)
             normalized_value = decimal_value / (2**len(most_frequent))
             print(f"  Binary {most_frequent} -> Decimal {decimal_value} -> Normalized {normalized_value:.4f}")
-
-# Made with Bob

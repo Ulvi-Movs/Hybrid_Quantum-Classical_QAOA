@@ -266,5 +266,3 @@ def visualize_multiple_counterfactuals_per_factual(X_train, y_train, factual_poi
     plt.grid(alpha=0.3)
     
     return plt.gcf()
-
-# Made with Bob

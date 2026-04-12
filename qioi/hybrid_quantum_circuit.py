@@ -278,5 +278,3 @@ class HybridQIOICircuit:
             continuous_values[i] = 2 * theta / np.pi - 1
         
         return continuous_values
-
-# Made with Bob
